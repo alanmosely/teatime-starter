@@ -35,7 +35,7 @@
     "markdown-it": "^15.0.3",
     "markdown-it-attrs": "^5.0.1",
     "markdown-it-emoji": "^3.1.0",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5"
   }
 }
